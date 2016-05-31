@@ -1,7 +1,7 @@
 The Grove Generic Digital In check the digital input signal. It can connect to another device such as Arduino, Raspberry Pi and so on. It also push a Event when digital input change.
 
-## API Desciption
-### https://iot.seeed.cc/v1/node/GenericDInD0/input?access_token=xxx
+## API Description
+### https://iot.seeed.cc/v1/node/GenericDInD0/input?access_token=019a76fba88780d349e4847afd70698c
 Read the input state of a generic digital input device
 
 ```
@@ -46,6 +46,6 @@ ws.onmessage = function (evt) {
 </script>
 ```
 ```
-response e.g.
+Response: 
 {"msg": {"input_changed": "14"}}
 ```

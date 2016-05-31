@@ -1,1 +1,1 @@
-This example driver, for test.
+The Grove Example is test driver for develop, not public.
