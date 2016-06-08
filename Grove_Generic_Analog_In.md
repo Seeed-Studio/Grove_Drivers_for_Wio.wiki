@@ -1,7 +1,7 @@
 The Grove Generic Analog In can read external analog value, range on 0~1023. 
 
 ## API Description
-### https://server_domain/v1/node/GenericAInA0/analog?access_token=your_token
+### GET /v1/node/GenericAInA0/analog
 Read the ADC measurement of a generic analog device. The full range is 0~1023.
 
 ```
@@ -15,7 +15,7 @@ HTTP 400 {"error": "failure reason here"}
 ```
 ```
 Curl example: 
-curl -k https://server_domain/v1/node/GenericAInA0/analog?access_token=your_token
+curl -k https://iot.seeed.cc/v1/node/GenericAInA0/analog
 
 Response: 
 {"analog": 2}

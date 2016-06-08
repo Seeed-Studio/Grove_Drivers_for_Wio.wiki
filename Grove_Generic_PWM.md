@@ -1,7 +1,7 @@
 The Grove Generic PWM can output a pwm signal whit specified frequency and duty. It also can be read for current state.
 
 ## API Description
-### https://server_domain/v1/node/GenericPWMOutD0/pwm?access_token=your_token
+### GET /v1/node/GenericPWMOutD0/pwm
 Read back the parameters of PWM.
 
 ```
@@ -17,13 +17,13 @@ HTTP 400 {"error": "failure reason here"}
 
 ```
 Curl example: 
-curl -k https://server_domain/v1/node/GenericPWMOutD0/pwm?access_token=your_token
+curl -k https://iot.seeed.cc/v1/node/GenericPWMOutD0/pwm
 
 Response: 
 {"freq": 1000, "duty_percent": 50.0}
 ```
 
-### https://server_domain/v1/node/GenericPWMOutD0/pwm/[duty_percent]?access_token=your_token
+### POST /v1/node/GenericPWMOutD0/pwm/[duty_percent]
 Output a PWM wave on specified IO. The default frequency is 1K Hz.
 
 ```
@@ -40,13 +40,13 @@ HTTP 400 {"error": "failure reason here"}
 
 ```
 Curl example: 
-curl -k -X POST https://server_domain/v1/node/GenericPWMOutD0/pwm/20?access_token=your_token
+curl -k -X POST https://iot.seeed.cc/v1/node/GenericPWMOutD0/pwm/20
 
 Response: 
 {"result": "ok"}
 ```
 
-### https://server_domain/v1/node/GenericPWMOutD0/pwm_with_freq/[duty_percent]/[freq]?access_token=your_token
+### POST /v1/node/GenericPWMOutD0/pwm_with_freq/[duty_percent]/[freq]
 Output a PWM wave on speicfied IO with specified frequency.
 
 ```
@@ -64,7 +64,7 @@ HTTP 400 {"error": "failure reason here"}
 
 ```
 Curl example: 
-curl -k -X POST https://server_domain/v1/node/GenericPWMOutD0/pwm_with_freq/20/2000?access_token=your_token
+curl -k -X POST https://iot.seeed.cc/v1/node/GenericPWMOutD0/pwm_with_freq/20/2000
 
 Response: 
 {"result": "ok"}
