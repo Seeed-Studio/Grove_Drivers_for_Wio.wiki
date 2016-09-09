@@ -3,3 +3,6 @@ Some Grove modules' hardware design is not natively compatible with Wio device, 
 ## Grove - Encoder
 
 ...
+
+## Grove - LCD RGB Backlight
+...
