@@ -15,4 +15,15 @@ You can just solder off `R1` and then short the two pads of `R1` with a chunk of
 
 _Fail on Wio Link, Wio Node_
 
-The `Grove - LCD RGB Backlight` works under 5V. But the communication signals can work with Wio Link's voltage 3.3V. So the thing we need to do is, power the `Grove - LCD RGB Backlight` with a 5V, e.g. We can grab 5V from USB.
+The `Grove - LCD RGB Backlight` works under 5V. But the communication signals can be compatible with Wio Link/Node's voltage 3.3V. So the thing we need to do is, power the `Grove - LCD RGB Backlight` with a 5V, e.g. We can grab 5V from USB.
+
+## Grove - Dust Sensor
+
+_Fail on Wio Link, Wio Node_
+
+Same as the `Grove - LCD RGB Backlight`, the `Grove - Dust Sensor` needs 5V power supply too. But the signal pin of `Grove - Dust Sensor` outputs 5V which will interfere in the GPIO of Wio Link/Node. The interaction may cause Wio Link/Node unable to OTA update its firmware. So we need inserting a 1K𝛀 resistor on the `SIG` line of `Grove - Dust Sensor`.
+
+![dustsensor](https://cloud.githubusercontent.com/assets/5130185/18392169/5fa191c6-76e3-11e6-8041-4912d26126f7.jpg)
+
+
+TBC📶🆖
