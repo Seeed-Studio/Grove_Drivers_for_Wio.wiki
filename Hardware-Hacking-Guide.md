@@ -27,5 +27,13 @@ Same as the `Grove - LCD RGB Backlight`, the `Grove - Dust Sensor` needs 5V powe
 
 ![dustsensor](https://cloud.githubusercontent.com/assets/5130185/18392169/5fa191c6-76e3-11e6-8041-4912d26126f7.jpg)
 
+## Grove - SPDT Relay(30A)
+
+_Fail on Wio Link, Wio Node_
+
+The `Grove - SPDT Relay(30A)` works under 5V. But the communication signals can be compatible with Wio Link/Node's 3.3V voltage. So the thing we need to do is, power the `Grove - SPDT Relay(30A)` with a 5V, e.g. We can grab 5V from USB.
+
+![spdtreplay](https://raw.githubusercontent.com/Seeed-Studio/Grove_Drivers_for_Wio/static/images/grove-spdt_relay_30a.jpg)
+
 
 TBC📶🆖
