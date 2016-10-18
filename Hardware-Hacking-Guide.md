@@ -15,7 +15,7 @@ You can just solder off `R1` and then short the two pads of `R1` with a chunk of
 
 _Fail on Wio Link, Wio Node_
 
-The `Grove - LCD RGB Backlight` works under 5V. But the communication signals can be compatible with Wio Link/Node's 3.3V voltage. So the thing we need to do is, power the `Grove - LCD RGB Backlight` with a 5V, e.g. We can grab 5V from USB.
+The `Grove - LCD RGB Backlight` works under 5V. But the communication signals can be compatible with Wio Link/Node's 3.3V voltage. So the thing we need to do is, power the `Grove - LCD RGB Backlight` with a 5V, e.g. We can grab 5V from USB. Please pull out this Grove while OTA the Wio device.
 
 ![](https://statics3.seeedstudio.com/images/104030001%201.jpg)
 
@@ -31,7 +31,7 @@ Same as the `Grove - LCD RGB Backlight`, the `Grove - Dust Sensor` needs 5V powe
 
 _Fail on Wio Link, Wio Node_
 
-The `Grove - SPDT Relay(30A)` works under 5V. But the communication signals can be compatible with Wio Link/Node's 3.3V voltage. So the thing we need to do is, power the `Grove - SPDT Relay(30A)` with a 5V, e.g. We can grab 5V from USB.
+The `Grove - SPDT Relay(30A)` works under 5V. But the communication signals can be compatible with Wio Link/Node's 3.3V voltage. We need to power the `Grove - SPDT Relay(30A)` with a 5V, e.g. We can grab 5V from USB. Please pull out this Grove while OTA the Wio device.
 
 ![spdtreplay](https://raw.githubusercontent.com/Seeed-Studio/Grove_Drivers_for_Wio/static/images/grove-spdt_relay_30a.jpg)
 
